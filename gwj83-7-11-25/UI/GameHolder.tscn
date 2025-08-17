@@ -1,0 +1,88 @@
+[gd_scene load_steps=19 format=3 uid="uid://b84hnixm1fv7n"]
+
+[ext_resource type="PackedScene" uid="uid://cxpskgrb7e473" path="res://UI/UserInterface.tscn" id="1_qqcox"]
+[ext_resource type="Shader" uid="uid://k5sycb1eeovw" path="res://Screen Effects/GameHolder.gdshader" id="1_tjiqg"]
+[ext_resource type="Script" uid="uid://djrfdagbmyiib" path="res://UI/Scripts/LevelLoader.cs" id="2_alvxt"]
+[ext_resource type="PackedScene" uid="uid://ds3v2wss3qus0" path="res://Levels/Level1.tscn" id="3_2mhku"]
+[ext_resource type="PackedScene" uid="uid://dd8kmfku78af0" path="res://CutScenes/FadeIn.tscn" id="4_70rjp"]
+[ext_resource type="PackedScene" uid="uid://s5k4eearpmr" path="res://Levels/Level2.tscn" id="4_tjiqg"]
+[ext_resource type="PackedScene" uid="uid://d1maf1stqjw2v" path="res://Levels/Level3.tscn" id="5_4ks2f"]
+[ext_resource type="PackedScene" uid="uid://cuwrcetdmechd" path="res://Levels/Level1.5.tscn" id="5_krx0p"]
+[ext_resource type="PackedScene" uid="uid://ba3jq34luwxuw" path="res://CutScenes/FadeOut.tscn" id="5_wdcmk"]
+[ext_resource type="PackedScene" uid="uid://bb8247n0wk8vk" path="res://Levels/EndScene.tscn" id="8_t45ga"]
+[ext_resource type="AudioStream" uid="uid://cn5xn80omo67x" path="res://Audio/Background/Says to Speculation - pATCHES (1).mp3" id="10_0su3t"]
+[ext_resource type="AudioStream" uid="uid://c0kfdikvpii2n" path="res://Audio/Background/Background Ambiance Combined.mp3" id="10_krx0p"]
+[ext_resource type="AudioStream" uid="uid://dcdg1kejq4cat" path="res://Audio/Background/466478__tri-tachyon__jazzy-vibes-36-loop-smooth-jazz.mp3" id="10_p5axe"]
+[ext_resource type="AudioStream" uid="uid://bv0m0flnjtsjo" path="res://Audio/Background/273451__zagi2__retro-action-groove-2.wav" id="11_r2bbf"]
+[ext_resource type="AudioStream" uid="uid://c3r7rj67e6f5b" path="res://Audio/Background/Humble Proofreading - pATCHES (1).mp3" id="12_og6nc"]
+[ext_resource type="AudioStream" uid="uid://bkpdmbq6417ta" path="res://Audio/Background/344494__frankum__sheltered-electronic-loop.wav" id="15_of1sm"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4ks2f"]
+shader = ExtResource("1_tjiqg")
+
+[sub_resource type="QuadMesh" id="QuadMesh_krx0p"]
+size = Vector2(480, 270)
+center_offset = Vector3(240, 135, 0)
+
+[node name="GameHolder" type="Node"]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = 2
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="CanvasLayer"]
+material = SubResource("ShaderMaterial_4ks2f")
+mesh = SubResource("QuadMesh_krx0p")
+
+[node name="UICanvas" type="CanvasLayer" parent="."]
+
+[node name="UserInterface" parent="UICanvas" instance=ExtResource("1_qqcox")]
+
+[node name="LevelLoader" type="Node2D" parent="." node_paths=PackedStringArray("FadeIn", "FadeOut", "mainMenuAudio", "levelOneAudio", "levelRatAudio", "levelTwoAudio", "LevelThreeAudio", "endAudio", "ambienceAudio")]
+script = ExtResource("2_alvxt")
+levels = Array[PackedScene]([null, ExtResource("3_2mhku"), ExtResource("5_krx0p"), ExtResource("4_tjiqg"), ExtResource("5_4ks2f"), ExtResource("8_t45ga")])
+FadeIn = NodePath("FadeIn")
+FadeOut = NodePath("FadeOut")
+mainMenuAudio = NodePath("../BackgroundMusic/MainMenuAudio")
+levelOneAudio = NodePath("../BackgroundMusic/LevelOneAudio")
+levelRatAudio = NodePath("../BackgroundMusic/LevelRatAudio")
+levelTwoAudio = NodePath("../BackgroundMusic/LevelTwoAudio")
+LevelThreeAudio = NodePath("../BackgroundMusic/LevelThreeAudio")
+endAudio = NodePath("../BackgroundMusic/GameEndAudio")
+ambienceAudio = NodePath("../BackgroundMusic/AmbienceAudio")
+
+[node name="FadeIn" parent="LevelLoader" instance=ExtResource("4_70rjp")]
+
+[node name="FadeOut" parent="LevelLoader" instance=ExtResource("5_wdcmk")]
+
+[node name="BackgroundMusic" type="Node2D" parent="."]
+
+[node name="MainMenuAudio" type="AudioStreamPlayer2D" parent="BackgroundMusic"]
+stream = ExtResource("10_0su3t")
+bus = &"Background"
+
+[node name="LevelOneAudio" type="AudioStreamPlayer2D" parent="BackgroundMusic"]
+stream = ExtResource("10_p5axe")
+volume_db = -12.764
+bus = &"Background"
+
+[node name="LevelRatAudio" type="AudioStreamPlayer2D" parent="BackgroundMusic"]
+stream = ExtResource("11_r2bbf")
+bus = &"Background"
+
+[node name="LevelTwoAudio" type="AudioStreamPlayer2D" parent="BackgroundMusic"]
+stream = ExtResource("12_og6nc")
+volume_db = -1.15
+bus = &"Background"
+
+[node name="LevelThreeAudio" type="AudioStreamPlayer2D" parent="BackgroundMusic"]
+stream = ExtResource("15_of1sm")
+bus = &"Background"
+
+[node name="GameEndAudio" type="AudioStreamPlayer2D" parent="BackgroundMusic"]
+stream = ExtResource("10_p5axe")
+bus = &"Background"
+
+[node name="AmbienceAudio" type="AudioStreamPlayer2D" parent="BackgroundMusic"]
+stream = ExtResource("10_krx0p")
+volume_db = 2.836
+bus = &"Background"

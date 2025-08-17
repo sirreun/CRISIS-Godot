@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3 uid="uid://dv1tminsdm3si"]
+
+[ext_resource type="Texture2D" uid="uid://buibwmaeq7oep" path="res://Obstacles/ObstacleSprites/Object Couch.png" id="1_0n5kr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c56md"]
+size = Vector2(63, 26.9063)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_0n5kr"]
+polygon = PackedVector2Array(-24, -7, -30, 5, -30, 24, -26, 28, -23, 11, 24, 11, 24, 27, 31, 28, 30, 5, 23, -7)
+
+[node name="couch" type="StaticBody2D"]
+collision_layer = 5
+collision_mask = 2
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_0n5kr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.5, 20.5469)
+shape = SubResource("RectangleShape2D_c56md")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="."]
+occluder = SubResource("OccluderPolygon2D_0n5kr")
+occluder_light_mask = 32

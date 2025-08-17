@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://spxuhsj10dqg"]
+
+[ext_resource type="Texture2D" uid="uid://grikguqetk1b" path="res://Obstacles/ObstacleSprites/Object Shrub Tall.png" id="1_kvqsg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c56md"]
+size = Vector2(19.875, 18.625)
+
+[node name="tallShrub" type="StaticBody2D"]
+collision_layer = 5
+collision_mask = 2
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_kvqsg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 14.6875)
+shape = SubResource("RectangleShape2D_c56md")

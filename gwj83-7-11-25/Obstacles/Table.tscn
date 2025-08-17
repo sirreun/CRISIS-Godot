@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://t11a1sgfr0rk"]
+
+[ext_resource type="Texture2D" uid="uid://dbql3gxoqy281" path="res://Obstacles/ObstacleSprites/Object Table.png" id="1_j0dg4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c56md"]
+size = Vector2(20.7622, 48.1355)
+
+[node name="Table" type="StaticBody2D"]
+collision_layer = 5
+collision_mask = 2
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_j0dg4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(2.98023e-08, -0.250022)
+scale = Vector2(1.10778, 1.21532)
+shape = SubResource("RectangleShape2D_c56md")

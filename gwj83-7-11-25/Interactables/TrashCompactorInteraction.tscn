@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://c0e1qa4un1gt2"]
+
+[ext_resource type="Script" uid="uid://65cwnk61n88u" path="res://Interactables/TrashCompactor.cs" id="1_lnror"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_shbv1"]
+size = Vector2(33, 32)
+
+[node name="TrashCompactorInteraction" type="Area2D"]
+collision_mask = 2
+script = ExtResource("1_lnror")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_shbv1")
+
+[connection signal="body_entered" from="." to="." method="OnBodyEntered"]
+[connection signal="body_exited" from="." to="." method="OnBodyExited"]

@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://ba3jq34luwxuw"]
+
+[ext_resource type="Script" uid="uid://crt7sphmwhuib" path="res://CutScenes/Scripts/CutScene.cs" id="1_dqrnl"]
+[ext_resource type="Script" uid="uid://pv8jqrfvdwa0" path="res://CutScenes/Scripts/Section.cs" id="2_s2sem"]
+
+[node name="FadeOut" type="Node2D" node_paths=PackedStringArray("sections")]
+script = ExtResource("1_dqrnl")
+_Name = "Fade Out"
+sections = [NodePath("Sections/FadeOut")]
+
+[node name="Sections" type="Node2D" parent="."]
+
+[node name="FadeOut" type="Node2D" parent="Sections" node_paths=PackedStringArray("sectionThatFollows")]
+script = ExtResource("2_s2sem")
+type = 3
+sectionThatFollows = NodePath("../FadeIn")
+
+[node name="FadeIn" type="Node2D" parent="Sections"]
+script = ExtResource("2_s2sem")
+type = 2
+TimeStart = 0.5
+FollowsASection = true

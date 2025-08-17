@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://dflok6by0p2ti"]
+
+[ext_resource type="Script" uid="uid://d4f2o3gog6lgu" path="res://Misc/NPC Scripts/Human/DebugKillHumanInteraction.cs" id="1_ua0k1"]
+[ext_resource type="Texture2D" uid="uid://d3u2ap40km0fx" path="res://Misc/icon.svg" id="2_48ve2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l33qw"]
+size = Vector2(28, 462)
+
+[node name="DebugKillHumanInteraction" type="Area2D" node_paths=PackedStringArray("humans")]
+collision_mask = 2
+script = ExtResource("1_ua0k1")
+humans = []
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_l33qw")
+
+[node name="Sprite2D" type="Sprite2D" parent="CollisionShape2D"]
+visible = false
+scale = Vector2(0.218433, 0.218058)
+texture = ExtResource("2_48ve2")
+
+[connection signal="body_entered" from="." to="." method="OnBodyEntered"]
+[connection signal="body_exited" from="." to="." method="OnBodyExited"]

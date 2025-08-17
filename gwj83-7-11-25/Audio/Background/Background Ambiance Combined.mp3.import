@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c0kfdikvpii2n"
+path="res://.godot/imported/Background Ambiance Combined.mp3-0ad8abb80789d5ebe2bc490fe60dd16f.mp3str"
+
+[deps]
+
+source_file="res://Audio/Background/Background Ambiance Combined.mp3"
+dest_files=["res://.godot/imported/Background Ambiance Combined.mp3-0ad8abb80789d5ebe2bc490fe60dd16f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

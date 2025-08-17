@@ -1,0 +1,78 @@
+[gd_scene load_steps=6 format=4 uid="uid://dcdgcqwshbh5y"]
+
+[ext_resource type="PackedScene" uid="uid://chs86y7yfgw88" path="res://Levels/RealLevelTemplate.tscn" id="1_x4tts"]
+[ext_resource type="TileSet" uid="uid://psdfrxqhsb2a" path="res://Floor/TileSets/FloorTiles4.0.tres" id="2_1w607"]
+[ext_resource type="PackedScene" uid="uid://xe04p47pnkqf" path="res://TrashItems/BananaPeel.tscn" id="2_vgocv"]
+[ext_resource type="PackedScene" uid="uid://bva6v6vensvqd" path="res://Doors/ExitDoor.tscn" id="3_1w607"]
+[ext_resource type="PackedScene" uid="uid://kwyei6m67qyy" path="res://Misc/Rats/Rat.tscn" id="5_1w607"]
+
+[node name="Practice3" type="Node2D"]
+
+[node name="_Level" parent="." instance=ExtResource("1_x4tts")]
+
+[node name=">CompletionManager" parent="_Level/Managers" index="1" node_paths=PackedStringArray("dirtyFloor")]
+dirtyFloor = NodePath("../../_Floor/>DirtyFloor/>Dirt")
+
+[node name="Position1" parent="_Level/Managers/_RatManager/RatPositions" index="0"]
+position = Vector2(91, 60)
+
+[node name="Position2" parent="_Level/Managers/_RatManager/RatPositions" index="1"]
+position = Vector2(-37, 99)
+
+[node name="Position3" parent="_Level/Managers/_RatManager/RatPositions" index="2"]
+position = Vector2(-40, 217)
+
+[node name="Position4" parent="_Level/Managers/_RatManager/RatPositions" index="3"]
+position = Vector2(93, 227)
+
+[node name="CameraToDoor" parent="_Level/Data/_LevelInfoTemplate/>CutScenes/_CompletionCutScene/Sections" index="0" node_paths=PackedStringArray("mainCamera", "cutsceneCamera", "startNode")]
+mainCamera = NodePath("../../../../../../_Roomba (Player)/Camera2D")
+cutsceneCamera = NodePath("../../../../../../CutSceneCamera")
+startNode = NodePath("../../../../../../_Roomba (Player)")
+
+[node name="CameraFromDoor" parent="_Level/Data/_LevelInfoTemplate/>CutScenes/_CompletionCutScene/Sections" index="1" node_paths=PackedStringArray("mainCamera", "cutsceneCamera", "cameraEndNode")]
+mainCamera = NodePath("../../../../../../_Roomba (Player)/Camera2D")
+cutsceneCamera = NodePath("../../../../../../CutSceneCamera")
+cameraEndNode = NodePath("../../../../../../_Roomba (Player)")
+
+[node name="DoorOpens" parent="_Level/Data/_LevelInfoTemplate/>CutScenes/_CompletionCutScene/Sections" index="2" node_paths=PackedStringArray("_animatedSprite2D")]
+_animatedSprite2D = NodePath("../../../../../../>LevelExit/_ExitDoor/AnimatedSprite2D")
+
+[node name=">DoorPosition" parent="_Level/Data/_LevelInfoTemplate/>CutScenes/_CompletionCutScene" index="1"]
+position = Vector2(-1, 0)
+
+[node name="CleanFloorTiles2" type="TileMapLayer" parent="_Level/_Floor/>DirtyFloor/[Parent of Copy of CleanFloorTiles]" index="0"]
+tile_map_data = PackedByteArray("AAD+/wEAAQACAAMAAAD+/wIAAQACAAMAAAD+/wMAAQACAAMAAAD+/wQAAQACAAMAAAD+/wUAAQACAAMAAAD+/wYAAQACAAMAAAD+/wcAAQACAAMAAAD//wEAAQACAAMAAAD//wIAAQACAAMAAAD//wMAAQACAAMAAAD//wQAAQACAAMAAAD//wUAAQACAAMAAAD//wYAAQACAAMAAAD//wcAAQACAAMAAAAAAAEAAQACAAMAAAAAAAIAAQACAAMAAAAAAAMAAQACAAMAAAAAAAQAAQACAAMAAAAAAAUAAQACAAMAAAAAAAYAAQACAAMAAAAAAAcAAQACAAMAAAABAAEAAQACAAMAAAABAAIAAQACAAMAAAABAAMAAQACAAMAAAABAAQAAQACAAMAAAABAAUAAQACAAMAAAABAAYAAQACAAMAAAABAAcAAQACAAMAAAACAAEAAQACAAMAAAACAAIAAQACAAMAAAACAAMAAQACAAMAAAACAAQAAQACAAMAAAACAAUAAQACAAMAAAACAAYAAQACAAMAAAACAAcAAQACAAMAAAADAAEAAQACAAMAAAADAAIAAQACAAMAAAADAAMAAQACAAMAAAADAAQAAQACAAMAAAADAAUAAQACAAMAAAADAAYAAQACAAMAAAADAAcAAQACAAMAAAA=")
+tile_set = ExtResource("2_1w607")
+
+[node name=">Dirt" parent="_Level/_Floor/>DirtyFloor" index="1"]
+tile_map_data = PackedByteArray("AAABAAQAAQADAAAAAAA=")
+
+[node name=">Cleaner" parent="_Level/_Floor" index="1" node_paths=PackedStringArray("_player")]
+_player = NodePath("../../_Roomba (Player)")
+
+[node name="CleanFloorTiles" parent="_Level/_Floor/>Cleaner/CleanFloor" index="0"]
+tile_map_data = PackedByteArray("AAD+/wEAAQACAAMAAAD+/wIAAQACAAMAAAD+/wMAAQACAAMAAAD+/wQAAQACAAMAAAD+/wUAAQACAAMAAAD+/wYAAQACAAMAAAD+/wcAAQACAAMAAAD//wEAAQACAAMAAAD//wIAAQACAAMAAAD//wMAAQACAAMAAAD//wQAAQACAAMAAAD//wUAAQACAAMAAAD//wYAAQACAAMAAAD//wcAAQACAAMAAAAAAAEAAQACAAMAAAAAAAIAAQACAAMAAAAAAAMAAQACAAMAAAAAAAQAAQACAAMAAAAAAAUAAQACAAMAAAAAAAYAAQACAAMAAAAAAAcAAQACAAMAAAABAAEAAQACAAMAAAABAAIAAQACAAMAAAABAAMAAQACAAMAAAABAAQAAQACAAMAAAABAAUAAQACAAMAAAABAAYAAQACAAMAAAABAAcAAQACAAMAAAACAAEAAQACAAMAAAACAAIAAQACAAMAAAACAAMAAQACAAMAAAACAAQAAQACAAMAAAACAAUAAQACAAMAAAACAAYAAQACAAMAAAACAAcAAQACAAMAAAADAAEAAQACAAMAAAADAAIAAQACAAMAAAADAAMAAQACAAMAAAADAAQAAQACAAMAAAADAAUAAQACAAMAAAADAAYAAQACAAMAAAADAAcAAQACAAMAAAA=")
+
+[node name="BananaPeel" parent="_Level/>TrashItems" index="0" instance=ExtResource("2_vgocv")]
+position = Vector2(58, 188)
+
+[node name="Rat" parent="_Level/>TrashItems" index="1" instance=ExtResource("5_1w607")]
+position = Vector2(1, 180)
+
+[node name="_Roomba (Player)" parent="_Level" index="7"]
+position = Vector2(3, 139)
+
+[node name="HoseParticles" parent="_Level/_Roomba (Player)" index="4"]
+emitting = true
+
+[node name="_ExitDoor" parent="_Level/>LevelExit" index="0" instance=ExtResource("3_1w607")]
+
+[editable path="_Level"]
+[editable path="_Level/Managers/_RatManager"]
+[editable path="_Level/Data/_LevelInfoTemplate"]
+[editable path="_Level/Data/_LevelInfoTemplate/>CutScenes/_CompletionCutScene"]
+[editable path="_Level/Data/_LevelInfoTemplate/>CutScenes/>CutSceneTemplate"]
+[editable path="_Level/_Floor"]
+[editable path="_Level/_Roomba (Player)"]
+[editable path="_Level/>LevelExit/_ExitDoor"]

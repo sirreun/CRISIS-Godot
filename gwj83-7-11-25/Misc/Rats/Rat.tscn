@@ -1,0 +1,194 @@
+[gd_scene load_steps=26 format=3 uid="uid://kwyei6m67qyy"]
+
+[ext_resource type="Script" uid="uid://blqqr0tpwcxc3" path="res://Misc/NPC Scripts/Rats/Rat.cs" id="1_5keah"]
+[ext_resource type="Texture2D" uid="uid://bh1m5r64bh5p5" path="res://Misc/NPC Sprites/Rats/Rat walk spritesheet.png" id="2_qoeud"]
+[ext_resource type="Texture2D" uid="uid://cdergg40kpxty" path="res://Misc/NPC Sprites/Rats/dazed.png" id="3_eoklg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eoklg"]
+atlas = ExtResource("2_qoeud")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sibx5"]
+atlas = ExtResource("2_qoeud")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mkidv"]
+atlas = ExtResource("2_qoeud")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xx6d4"]
+atlas = ExtResource("2_qoeud")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0840w"]
+atlas = ExtResource("2_qoeud")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_psf8j"]
+atlas = ExtResource("2_qoeud")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_slcwo"]
+atlas = ExtResource("2_qoeud")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e341c"]
+atlas = ExtResource("2_qoeud")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iv1va"]
+atlas = ExtResource("2_qoeud")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mjnvg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eoklg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sibx5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mkidv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xx6d4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0840w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_psf8j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_slcwo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e341c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iv1va")
+}],
+"loop": true,
+"name": &"move",
+"speed": 30.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6sa61"]
+size = Vector2(25, 9)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_qoeud"]
+polygon = PackedVector2Array(-13, -8, -13, -3, -8, 1, 8, 1, 16, -7, 15, -9, 7, -4, 3, -8, -3, -8, -6, -8, -7, -9)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mjnvg"]
+atlas = ExtResource("3_eoklg")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ihrfu"]
+atlas = ExtResource("3_eoklg")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gkpth"]
+atlas = ExtResource("3_eoklg")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_15gfs"]
+atlas = ExtResource("3_eoklg")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8wu22"]
+atlas = ExtResource("3_eoklg")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kjgmb"]
+atlas = ExtResource("3_eoklg")
+region = Rect2(64, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3aqs6"]
+atlas = ExtResource("3_eoklg")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dhejx"]
+atlas = ExtResource("3_eoklg")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jn18r"]
+atlas = ExtResource("3_eoklg")
+region = Rect2(64, 64, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_d2b1e"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": null
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mjnvg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ihrfu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gkpth")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_15gfs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8wu22")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kjgmb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3aqs6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dhejx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jn18r")
+}],
+"loop": true,
+"name": &"dazed",
+"speed": 10.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"empty",
+"speed": 5.0
+}]
+
+[node name="Rat" type="CharacterBody2D" node_paths=PackedStringArray("sprite", "randomRatAudio")]
+editor_description = "Rat has motion floating so it doesn't get stuck on objects"
+collision_layer = 36
+collision_mask = 2
+motion_mode = 1
+wall_min_slide_angle = 0.174533
+script = ExtResource("1_5keah")
+sprite = NodePath("AnimatedSprite2D")
+speed = 80.0
+timeToStun = 0.0
+randomRatAudio = NodePath("RandomNoiseStream")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_mjnvg")
+animation = &"move"
+frame_progress = 0.169529
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-0.5, -3.5)
+shape = SubResource("RectangleShape2D_6sa61")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="."]
+occluder = SubResource("OccluderPolygon2D_qoeud")
+
+[node name="Dazed" type="AnimatedSprite2D" parent="."]
+position = Vector2(-1, -14)
+scale = Vector2(0.27, 0.27)
+sprite_frames = SubResource("SpriteFrames_d2b1e")
+animation = &"dazed"
+
+[node name="RandomNoiseStream" type="AudioStreamPlayer2D" parent="."]
+bus = &"SFX"

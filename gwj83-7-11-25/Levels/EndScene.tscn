@@ -1,0 +1,214 @@
+[gd_scene load_steps=32 format=4 uid="uid://bb8247n0wk8vk"]
+
+[ext_resource type="PackedScene" uid="uid://7uypbawb0m5n" path="res://Player/Roomba (Player).tscn" id="1_b8100"]
+[ext_resource type="TileSet" uid="uid://psdfrxqhsb2a" path="res://Floor/TileSets/FloorTiles4.0.tres" id="1_o5ats"]
+[ext_resource type="Script" uid="uid://dvyph0eq8s6o7" path="res://Levels/Scripts/EndScene.cs" id="1_t3htd"]
+[ext_resource type="Texture2D" uid="uid://cp1fhttnn5u18" path="res://Misc/last alarm.png" id="2_uvgcc"]
+[ext_resource type="Texture2D" uid="uid://dfqbq6wx075jw" path="res://Misc/NPC Sprites/Alien/Alien idle.png" id="4_5qicp"]
+[ext_resource type="Script" uid="uid://djt5dfkorhw1m" path="res://Levels/Scripts/FinalLevelLight.cs" id="4_wmktp"]
+[ext_resource type="Texture2D" uid="uid://cpfhrwbj5rro6" path="res://Misc/NPC Sprites/Alien/Alien monch.png" id="5_uvgcc"]
+[ext_resource type="Script" uid="uid://ctrx1vxwrii8i" path="res://Misc/NPC Scripts/Alien/AlienFinalAnim.cs" id="6_5qicp"]
+[ext_resource type="PackedScene" uid="uid://dgshh7e8gr6ui" path="res://CutScenes/CutSceneManager.tscn" id="9_pq7nn"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wmktp"]
+atlas = ExtResource("4_5qicp")
+region = Rect2(0, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rbulr"]
+atlas = ExtResource("4_5qicp")
+region = Rect2(96, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pq7nn"]
+atlas = ExtResource("4_5qicp")
+region = Rect2(192, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dako7"]
+atlas = ExtResource("4_5qicp")
+region = Rect2(288, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rsawx"]
+atlas = ExtResource("4_5qicp")
+region = Rect2(384, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kj0vf"]
+atlas = ExtResource("4_5qicp")
+region = Rect2(480, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8qctu"]
+atlas = ExtResource("4_5qicp")
+region = Rect2(576, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_75t67"]
+atlas = ExtResource("4_5qicp")
+region = Rect2(672, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5qicp"]
+atlas = ExtResource("5_uvgcc")
+region = Rect2(0, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ag06g"]
+atlas = ExtResource("5_uvgcc")
+region = Rect2(96, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t3htd"]
+atlas = ExtResource("5_uvgcc")
+region = Rect2(192, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iu0eg"]
+atlas = ExtResource("5_uvgcc")
+region = Rect2(288, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_haugb"]
+atlas = ExtResource("5_uvgcc")
+region = Rect2(384, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7suhr"]
+atlas = ExtResource("5_uvgcc")
+region = Rect2(480, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ndk4d"]
+atlas = ExtResource("5_uvgcc")
+region = Rect2(576, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pteiy"]
+atlas = ExtResource("5_uvgcc")
+region = Rect2(672, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y4nnb"]
+atlas = ExtResource("5_uvgcc")
+region = Rect2(768, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_akf6k"]
+atlas = ExtResource("5_uvgcc")
+region = Rect2(864, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n6wg0"]
+atlas = ExtResource("5_uvgcc")
+region = Rect2(960, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_55mdn"]
+atlas = ExtResource("5_uvgcc")
+region = Rect2(1056, 0, 96, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_khuhg"]
+atlas = ExtResource("5_uvgcc")
+region = Rect2(1152, 0, 96, 160)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_iu0eg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wmktp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rbulr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pq7nn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dako7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rsawx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kj0vf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8qctu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_75t67")
+}],
+"loop": false,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5qicp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ag06g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t3htd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iu0eg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_haugb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7suhr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ndk4d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pteiy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y4nnb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_akf6k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n6wg0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_55mdn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_khuhg")
+}],
+"loop": false,
+"name": &"monch",
+"speed": 10.0
+}]
+
+[node name="EndScene" type="Node2D"]
+script = ExtResource("1_t3htd")
+
+[node name="CutSceneManager" parent="." instance=ExtResource("9_pq7nn")]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(206, 114)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+position = Vector2(86, 92)
+tile_map_data = PackedByteArray("AAABAAEAAQABAAAAAAABAAIAAQAAAAAAAAABAAMAAQABAAAAAAACAAEAAQAAAAAAAAACAAIAAQAAAAAAAAACAAMAAQABAAAAAAADAAEAAQAAAAAAAAADAAIAAQABAAAAAAADAAMAAQAAAAAAAAAEAAEAAQABAAAAAAAEAAIAAQAAAAAAAAAEAAMAAQAAAAAAAAAFAAEAAQABAAAAAAAFAAIAAQABAAAAAAAFAAMAAQAAAAAAAAAGAAEAAQABAAAAAAAGAAIAAQAAAAAAAAAGAAMAAQABAAAAAAAHAAEAAQABAAAAAAAHAAIAAQAAAAAAAAAHAAMAAQABAAAAAAAAAP3/AQAJAAIAAAAAAP7/AQAJAAMAAAABAP3/AQAJAAIAAAABAP7/AQAJAAMAAAACAP3/AQAJAAIAAAACAP7/AQAJAAMAAAADAP3/AQAJAAIAAAADAP7/AQAJAAMAAAAEAP3/AQAJAAIAAAAEAP7/AQAJAAMAAAAFAP3/AQAJAAIAAAAFAP7/AQAJAAMAAAAGAP3/AQAJAAIAAAAGAP7/AQAJAAMAAAAHAP3/AQAJAAIAAAAHAP7/AQAJAAMAAAAAAP//AQABAAAAAAAAAAAAAQABAAAAAAABAP//AQAAAAAAAAABAAAAAQAAAAAAAAACAP//AQABAAAAAAACAAAAAQAAAAAAAAADAP//AQAAAAAAAAADAAAAAQABAAAAAAAEAP//AQABAAAAAAAEAAAAAQAAAAAAAAAFAP//AQABAAAAAAAFAAAAAQAAAAAAAAAGAP//AQABAAAAAAAGAAAAAQABAAAAAAAHAP//AQABAAAAAAAHAAAAAQAAAAAAAAAAAAEAAQAAAAAAAAAAAAIAAQAAAAAAAAAAAAMAAQAAAAAAAAD//wMAAQADAAUAAAD//wIAAQADAAUAAAD//wEAAQADAAUAAAD//wAAAQADAAUAAAD/////AQADAAUAAAAIAP//AQAAAAAAAAAIAAAAAQAAAAAAAAAIAAEAAQAAAAAAAAAIAAIAAQAAAAAAAAAIAAMAAQAAAAAAAAD+////AQADAAUAAAD+/wAAAQADAAUAAAD+/wEAAQADAAUAAAD+/wIAAQADAAUAAAD+/wMAAQADAAUAAAD9/wMAAQADAAUAAAD9/wIAAQADAAUAAAD9/wEAAQADAAUAAAD9/wAAAQADAAUAAAD9////AQADAAUAAAD9//7/AQADAAUAAAD8////AQADAAUAAAD8/wAAAQADAAUAAAD8/wEAAQADAAUAAAD8/wIAAQADAAUAAAD8/wMAAQADAAUAAAD8//7/AQADAAUAAAD+//7/AQADAAUAAAD///7/AQADAAUAAAD///3/AQADAAUAAAD+//3/AQADAAUAAAD9//3/AQADAAUAAAD8//3/AQADAAUAAAD8/wQAAQADAAUAAAD8/wUAAQADAAUAAAD9/wQAAQADAAUAAAD9/wUAAQADAAUAAAD+/wQAAQADAAUAAAD+/wUAAQADAAUAAAD//wQAAQADAAUAAAD//wUAAQADAAUAAAAAAAQAAQADAAUAAAAAAAUAAQADAAUAAAABAAQAAQADAAUAAAABAAUAAQADAAUAAAACAAQAAQADAAUAAAACAAUAAQADAAUAAAADAAQAAQADAAUAAAADAAUAAQADAAUAAAAEAAQAAQADAAUAAAAEAAUAAQADAAUAAAAFAAQAAQADAAUAAAAFAAUAAQADAAUAAAAGAAQAAQADAAUAAAAGAAUAAQADAAUAAAAHAAQAAQADAAUAAAAHAAUAAQADAAUAAAAIAAQAAQADAAUAAAAIAAUAAQADAAUAAAAJAAQAAQADAAUAAAAJAAUAAQADAAUAAAA=")
+tile_set = ExtResource("1_o5ats")
+
+[node name="_Roomba (Player)" parent="." instance=ExtResource("1_b8100")]
+position = Vector2(186, 148)
+MovementSpeed = 0
+startingRotation = 1.571
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(227, 102)
+sprite_frames = SubResource("SpriteFrames_iu0eg")
+animation = &"monch"
+script = ExtResource("6_5qicp")
+
+[node name="PointLight2D" type="PointLight2D" parent="." node_paths=PackedStringArray("TargetLight")]
+position = Vector2(300, 120)
+scale = Vector2(7.30882, 10.8382)
+color = Color(0.619608, 0.184314, 0.0862745, 1)
+energy = 1.6
+blend_mode = 2
+range_z_min = -3
+range_z_max = 1
+texture = ExtResource("2_uvgcc")
+offset = Vector2(-11.0038, -1.88453)
+texture_scale = 0.43
+script = ExtResource("4_wmktp")
+TargetLight = NodePath(".")
+
+[node name="CanvasModulate" type="CanvasModulate" parent="."]
+z_index = 1
+position = Vector2(154, 214)
+color = Color(0.07, 0.07, 0.07, 1)

@@ -1,0 +1,128 @@
+[gd_scene load_steps=15 format=3 uid="uid://bldyt3l5a355"]
+
+[ext_resource type="Texture2D" uid="uid://cktn7m8xihb5t" path="res://Doors/Sprites/Door Animation.png" id="1_4dsbr"]
+[ext_resource type="Texture2D" uid="uid://h0cp8vbv0ola" path="res://Doors/Sprites/Door Animation empt.png" id="2_0vldo"]
+[ext_resource type="Script" uid="uid://b8kiihhcaxp" path="res://DoorAnimation.cs" id="2_rythu"]
+[ext_resource type="AudioStream" uid="uid://qrocy8tij6qg" path="res://Audio/Door/Door Sound Fixed.mp3" id="4_0vldo"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0vldo"]
+atlas = ExtResource("1_4dsbr")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_epjde"]
+atlas = ExtResource("1_4dsbr")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p10rr"]
+atlas = ExtResource("1_4dsbr")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l1w38"]
+atlas = ExtResource("1_4dsbr")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4dsbr"]
+atlas = ExtResource("1_4dsbr")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hvka2"]
+atlas = ExtResource("1_4dsbr")
+region = Rect2(512, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cv1ov"]
+atlas = ExtResource("1_4dsbr")
+region = Rect2(576, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pi2k7"]
+atlas = ExtResource("2_0vldo")
+region = Rect2(640, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ksu82"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0vldo")
+}],
+"loop": true,
+"name": &"close",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_epjde")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p10rr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l1w38")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p10rr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p10rr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p10rr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p10rr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p10rr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p10rr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p10rr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p10rr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p10rr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p10rr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4dsbr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hvka2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cv1ov")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pi2k7")
+}],
+"loop": false,
+"name": &"open",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gik0s"]
+size = Vector2(64, 42)
+
+[node name="_BigExitDoor" type="StaticBody2D"]
+z_index = 5
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." node_paths=PackedStringArray("collider", "doorOpenAudio")]
+sprite_frames = SubResource("SpriteFrames_ksu82")
+animation = &"open"
+frame = 16
+frame_progress = 1.0
+script = ExtResource("2_rythu")
+collider = NodePath("../CollisionShape2D")
+doorOpenAudio = NodePath("../DoorOpenStream")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 11)
+shape = SubResource("RectangleShape2D_gik0s")
+
+[node name="DoorOpenStream" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("4_0vldo")
+bus = &"SFX"

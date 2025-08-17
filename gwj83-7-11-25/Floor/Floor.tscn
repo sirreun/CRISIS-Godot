@@ -1,0 +1,42 @@
+[gd_scene load_steps=5 format=3 uid="uid://3icroai8kwvq"]
+
+[ext_resource type="Script" uid="uid://cxksm610j734h" path="res://Floor/Scripts/Cleaner.cs" id="1_ag6cs"]
+[ext_resource type="Script" uid="uid://duvvt65105sn2" path="res://Floor/Scripts/DirtyFloorTileLayer.cs" id="2_ifofi"]
+[ext_resource type="TileSet" uid="uid://psdfrxqhsb2a" path="res://Floor/TileSets/FloorTiles4.0.tres" id="3_tvfjg"]
+[ext_resource type="AudioStream" uid="uid://d1nfemj50v641" path="res://Audio/Player/cleanerEmpty.wav" id="4_ifofi"]
+
+[node name="_Floor" type="Node2D"]
+
+[node name=">DirtyFloor" type="Node2D" parent="."]
+editor_description = "Parent Node for the Dirt tile layer and a copy of  the clean floor tile layer (child to CleanFloor) which goes above the Dirt tile layer."
+z_index = -1
+
+[node name="[Parent of Copy of CleanFloorTiles]" type="Node2D" parent=">DirtyFloor"]
+
+[node name=">Dirt" type="TileMapLayer" parent=">DirtyFloor"]
+editor_description = "The tile layer for dirt.
+(Editor Only) Images - only used when adding new dirt tiles to the game.
+(Editor Only) Get Image Coordinates - only turned on when in the editor, not a part of the game. 
+To get image coordinates, check the box and put in an image. when the scene is run, the list of formated coordinates will be printed in the console."
+script = ExtResource("2_ifofi")
+
+[node name=">Cleaner" type="Node2D" parent="." node_paths=PackedStringArray("cleanTileFloor", "outOfCleanerAudio")]
+editor_description = "The layer which cleans the dirt tiles by masking the Dirt tile layer to reveal the tiles in CleanFloor.
+Player - the player node
+Clean Tile Floor - the node which holds the clean floor tile layer. 
+Line Width - the width of the cleaning lines drawn that make the mask."
+clip_children = 2
+script = ExtResource("1_ag6cs")
+cleanTileFloor = NodePath("CleanFloor")
+lineWidth = 18.5
+outOfCleanerAudio = NodePath("../Audio/OutOfCleanerStream")
+
+[node name="CleanFloor" type="Node2D" parent=">Cleaner"]
+
+[node name="CleanFloorTiles" type="TileMapLayer" parent=">Cleaner/CleanFloor"]
+tile_set = ExtResource("3_tvfjg")
+
+[node name="Audio" type="Node2D" parent="."]
+
+[node name="OutOfCleanerStream" type="AudioStreamPlayer2D" parent="Audio"]
+stream = ExtResource("4_ifofi")

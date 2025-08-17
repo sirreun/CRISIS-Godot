@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://boknpk2ywluxo"]
+
+[ext_resource type="Texture2D" uid="uid://bqdt7mfy5ysx7" path="res://Obstacles/ObstacleSprites/Desk.png" id="1_ep8l3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t5y75"]
+size = Vector2(69, 39)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_se7ci"]
+polygon = PackedVector2Array(-32, -19, 32, -19, 33, 16, -32, 16)
+
+[node name="Desk" type="StaticBody2D"]
+
+[node name="Desk" type="Sprite2D" parent="."]
+texture = ExtResource("1_ep8l3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.5, 12.5)
+shape = SubResource("RectangleShape2D_t5y75")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="."]
+occluder = SubResource("OccluderPolygon2D_se7ci")

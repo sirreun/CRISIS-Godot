@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://cabbt5xfx2x5f"]
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_pof6v"]
+a = Vector2(0, 150)
+b = Vector2(0, -150)
+
+[node name="detectPlayer" type="Area2D"]
+collision_layer = 129
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("SegmentShape2D_pof6v")
+debug_color = Color(0, 0.598582, 0.708097, 0.42)

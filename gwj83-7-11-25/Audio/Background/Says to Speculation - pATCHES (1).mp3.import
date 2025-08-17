@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cn5xn80omo67x"
+path="res://.godot/imported/Says to Speculation - pATCHES (1).mp3-e6e0b7a242d12c77acac70389c60c715.mp3str"
+
+[deps]
+
+source_file="res://Audio/Background/Says to Speculation - pATCHES (1).mp3"
+dest_files=["res://.godot/imported/Says to Speculation - pATCHES (1).mp3-e6e0b7a242d12c77acac70389c60c715.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

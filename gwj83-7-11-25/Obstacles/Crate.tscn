@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://pquynnnvkgs0"]
+
+[ext_resource type="Texture2D" uid="uid://demyb2vhpgrhj" path="res://Obstacles/ObstacleSprites/Object Crate.png" id="1_8565e"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c56md"]
+size = Vector2(43, 20)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_8565e"]
+polygon = PackedVector2Array(-14, -13, -14, 14, 14, 14, 14, -13)
+
+[node name="Crate" type="StaticBody2D"]
+collision_layer = 5
+collision_mask = 2
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_8565e")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.5, 7)
+shape = SubResource("RectangleShape2D_c56md")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="."]
+occluder = SubResource("OccluderPolygon2D_8565e")

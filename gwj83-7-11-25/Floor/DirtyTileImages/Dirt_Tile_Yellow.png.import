@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://dofmuhxpygilw"
+path="res://.godot/imported/Dirt_Tile_Yellow.png-1fb4775cdd731bdbdad00ee59d26ac8c.image"
+
+[deps]
+
+source_file="res://Floor/DirtyTileImages/Dirt_Tile_Yellow.png"
+dest_files=["res://.godot/imported/Dirt_Tile_Yellow.png-1fb4775cdd731bdbdad00ee59d26ac8c.image"]
+
+[params]
+

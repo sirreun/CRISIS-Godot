@@ -1,0 +1,39 @@
+[gd_resource type="TileSet" load_steps=8 format=3 uid="uid://2fl2vlk5lq3"]
+
+[ext_resource type="Texture2D" uid="uid://8nw5vl0re7ce" path="res://Floor/TileSetsPNGs/Tileset Dirt 1.png" id="1_1grbs"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_1grbs"]
+tile_data = PackedInt32Array(0, 1, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_p173u"]
+tile_data = PackedInt32Array(0, 65537, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_1206i"]
+tile_data = PackedInt32Array(0, 131073, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_2lhyb"]
+tile_data = PackedInt32Array(0, 196609, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_8gcx3"]
+tile_data = PackedInt32Array(0, 1, 1, 65536, 1, 2, 1, 65537, 1, 65537, 65537, 2)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p173u"]
+texture = ExtResource("1_1grbs")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+0:2/0 = 0
+1:1/0 = 0
+1:2/0 = 0
+
+[resource]
+tile_size = Vector2i(32, 32)
+sources/1 = SubResource("TileSetAtlasSource_p173u")
+pattern_0 = SubResource("TileMapPattern_1grbs")
+pattern_1 = SubResource("TileMapPattern_p173u")
+pattern_2 = SubResource("TileMapPattern_1206i")
+pattern_3 = SubResource("TileMapPattern_2lhyb")
+pattern_4 = SubResource("TileMapPattern_8gcx3")

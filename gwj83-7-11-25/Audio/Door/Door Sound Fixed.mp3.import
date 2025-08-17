@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://qrocy8tij6qg"
+path="res://.godot/imported/Door Sound Fixed.mp3-62c1b3ed2b919af49d434028a80385b9.mp3str"
+
+[deps]
+
+source_file="res://Audio/Door/Door Sound Fixed.mp3"
+dest_files=["res://.godot/imported/Door Sound Fixed.mp3-62c1b3ed2b919af49d434028a80385b9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,24 @@
+[gd_scene load_steps=5 format=3 uid="uid://28dsdmc57ui1"]
+
+[ext_resource type="Texture2D" uid="uid://dk7f3m8f1gmae" path="res://Obstacles/ObstacleSprites/Chair left facing.png" id="1_oy84m"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_ehvbi"]
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_oy84m"]
+polygon = PackedVector2Array(-12, -13, -8, -13, -8, 6, 12, 6, 12, 22, -12, 21)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_00url"]
+size = Vector2(29, 18)
+
+[node name="ChairL" type="StaticBody2D"]
+physics_material_override = SubResource("PhysicsMaterial_ehvbi")
+
+[node name="ChairLeftFacing" type="Sprite2D" parent="."]
+texture = ExtResource("1_oy84m")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="."]
+occluder = SubResource("OccluderPolygon2D_oy84m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.5, 24)
+shape = SubResource("RectangleShape2D_00url")

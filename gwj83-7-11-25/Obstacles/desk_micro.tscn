@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://dgy0vpfgvcufv"]
+
+[ext_resource type="Texture2D" uid="uid://b2c70cvawipxa" path="res://Obstacles/ObstacleSprites/Desk with Stuff variant.png" id="1_2jaln"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ddj7a"]
+size = Vector2(68, 50)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_wr13j"]
+polygon = PackedVector2Array(-32, -7.93, 32, -8.04, 32, 31, -32, 31)
+
+[node name="DeskMicro" type="StaticBody2D"]
+
+[node name="DeskWithStuffVariant" type="Sprite2D" parent="."]
+texture = ExtResource("1_2jaln")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 6)
+shape = SubResource("RectangleShape2D_ddj7a")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="."]
+position = Vector2(0, -11)
+occluder = SubResource("OccluderPolygon2D_wr13j")
+occluder_light_mask = 32

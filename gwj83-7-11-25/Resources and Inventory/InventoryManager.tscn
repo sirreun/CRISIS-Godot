@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://cmqo2sy6x0ew3"]
+
+[ext_resource type="Script" uid="uid://8eqd3ao18vmq" path="res://Resources and Inventory/Scripts/InventoryManager.cs" id="1_xbiyt"]
+
+[node name=">InventoryManager" type="Node2D"]
+editor_description = "For each level, can change the starting states of the inventory. Since the game is linear this can be changed manually."
+script = ExtResource("1_xbiyt")
+HasHose = false

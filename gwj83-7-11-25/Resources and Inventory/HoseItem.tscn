@@ -1,0 +1,62 @@
+[gd_scene load_steps=7 format=3 uid="uid://djsb7r6ihnict"]
+
+[ext_resource type="Script" uid="uid://tl1wdyl0s4k3" path="res://Resources and Inventory/HoseItem.cs" id="1_friu2"]
+[ext_resource type="Texture2D" uid="uid://2g5mptmdt5vp" path="res://UI/UISprites/hose icon.png" id="2_pjvxa"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ywwxv"]
+
+[sub_resource type="Animation" id="Animation_friu2"]
+resource_name = "Float"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.466667, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -3), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_pjvxa"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ywwxv"]
+_data = {
+&"Float": SubResource("Animation_friu2"),
+&"RESET": SubResource("Animation_pjvxa")
+}
+
+[node name="HoseItem" type="Area2D"]
+collision_mask = 2
+script = ExtResource("1_friu2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_ywwxv")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_pjvxa")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_ywwxv")
+}
+autoplay = "Float"
+speed_scale = 0.62
+
+[connection signal="body_entered" from="." to="." method="OnBodyEntered"]

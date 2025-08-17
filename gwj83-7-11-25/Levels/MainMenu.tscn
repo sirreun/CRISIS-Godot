@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://cuga6dha7xx35"]
+
+[ext_resource type="PackedScene" uid="uid://dxm7qwf2psfys" path="res://Levels/Depreciated/LevelTemplate.tscn" id="1_yw2i3"]
+
+[node name="MainMenu" type="Node2D"]
+
+[node name="LevelTemplate" parent="." instance=ExtResource("1_yw2i3")]
+
+[editable path="LevelTemplate"]
+[editable path="LevelTemplate/Data/LevelOneInfo"]
+[editable path="LevelTemplate/Floor"]
+[editable path="LevelTemplate/Player"]
+[editable path="LevelTemplate/ExitDoor"]

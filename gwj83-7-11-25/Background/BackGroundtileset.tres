@@ -1,0 +1,20 @@
+[gd_resource type="TileSet" load_steps=3 format=3 uid="uid://dys42e1t33p8n"]
+
+[ext_resource type="Texture2D" uid="uid://c3cekssc2rn0k" path="res://Background/Space Tileset.png" id="1_buaho"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rk6yv"]
+texture = ExtResource("1_buaho")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+2:1/0 = 0
+1:1/0 = 0
+0:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+
+[resource]
+tile_size = Vector2i(32, 32)
+sources/0 = SubResource("TileSetAtlasSource_rk6yv")

@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://bbjqlq80roewc"]
+
+[ext_resource type="Texture2D" uid="uid://ljgadusdxyrq" path="res://Obstacles/ObstacleSprites/Alien Containment.png" id="1_iy4bf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k12gy"]
+size = Vector2(136, 76)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_iy4bf"]
+polygon = PackedVector2Array(-39, 14, 40, 14, 40, 57, -40, 58)
+
+[node name="alienContainer" type="StaticBody2D"]
+
+[node name="AlienContainment" type="Sprite2D" parent="."]
+texture = ExtResource("1_iy4bf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 94)
+shape = SubResource("RectangleShape2D_k12gy")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="."]
+occluder = SubResource("OccluderPolygon2D_iy4bf")

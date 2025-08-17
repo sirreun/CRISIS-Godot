@@ -1,0 +1,257 @@
+[gd_scene load_steps=12 format=3 uid="uid://cxpskgrb7e473"]
+
+[ext_resource type="Script" uid="uid://dpcr5yua8jvjf" path="res://UI/Scripts/UICounter.cs" id="1_njdwo"]
+[ext_resource type="Texture2D" uid="uid://btbn7ta40djc5" path="res://UI/UISprites/Trash ui( red).png" id="1_pwec2"]
+[ext_resource type="Script" uid="uid://bc7remivoupjq" path="res://UI/Scripts/UserInterfaceManager.cs" id="1_ybch3"]
+[ext_resource type="FontFile" uid="uid://bdx2rsj82vlhj" path="res://Fonts/pixel-typewrite(1).ttf" id="2_x8nsj"]
+[ext_resource type="Texture2D" uid="uid://bdfl8lm8ljty7" path="res://UI/UISprites/Cleaning fluid ui (lighter bottom).png" id="3_u0rg0"]
+[ext_resource type="Texture2D" uid="uid://b07vf41gv67gl" path="res://UI/UISprites/level clear percent bar.png" id="4_7b8bc"]
+[ext_resource type="Script" uid="uid://b3tbro2g1ttqv" path="res://UI/Scripts/InventoryUI.cs" id="5_3n0a0"]
+[ext_resource type="Texture2D" uid="uid://br1j1v6kcd1xi" path="res://UI/UISprites/vacuum icon.png" id="6_ybch3"]
+[ext_resource type="Texture2D" uid="uid://7ft4jtbwckfe" path="res://UI/UISprites/mop.png" id="7_x8nsj"]
+[ext_resource type="Texture2D" uid="uid://2g5mptmdt5vp" path="res://UI/UISprites/hose icon.png" id="8_5t10l"]
+[ext_resource type="AudioStream" uid="uid://b4c303d0dj08t" path="res://Audio/Trash/TRASH FULL.mp3" id="11_5t10l"]
+
+[node name="UserInterface" type="Control" node_paths=PackedStringArray("FadeInOutRect", "interactionText", "uiHintsText", "cleaningFluidUI", "BottomRightUI", "BottomLeftUI", "TopRightUI", "TopLeftUI")]
+z_index = 10
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_ybch3")
+FadeInOutRect = NodePath("FadeInOutColorRect")
+interactionText = NodePath("BottomRightUI/Interaction Text")
+uiHintsText = NodePath("MiddleUI/UIHints")
+cleaningFluidUI = NodePath("BottomLeftUI/GridContainer/FluidUIBar/Panel")
+BottomRightUI = NodePath("BottomRightUI")
+BottomLeftUI = NodePath("BottomLeftUI")
+TopRightUI = NodePath("TopRightUI")
+TopLeftUI = NodePath("TopLeftUI")
+
+[node name="MiddleUI" type="Control" parent="."]
+layout_mode = 1
+anchor_right = 0.083
+anchor_bottom = 0.148
+offset_left = 90.0
+offset_top = 70.0
+offset_right = 360.0
+offset_bottom = 160.0
+
+[node name="UIHints" type="Label" parent="MiddleUI"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -84.0
+offset_top = -53.0
+offset_right = 84.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 1
+theme_override_constants/shadow_outline_size = 1
+theme_override_fonts/font = ExtResource("2_x8nsj")
+theme_override_font_sizes/font_size = 14
+text = "test"
+
+[node name="BottomRightUI" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -100.0
+offset_top = -20.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="Interaction Text" type="Label" parent="BottomRightUI"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 1
+theme_override_constants/shadow_outline_size = 1
+theme_override_fonts/font = ExtResource("2_x8nsj")
+theme_override_font_sizes/font_size = 14
+
+[node name="BottomLeftUI" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -100.0
+offset_bottom = -100.0
+grow_vertical = 0
+
+[node name="GridContainer" type="GridContainer" parent="BottomLeftUI"]
+layout_mode = 0
+offset_right = 99.0
+offset_bottom = 99.0
+theme_override_constants/h_separation = 24
+columns = 2
+
+[node name="TrashUIBar" type="Panel" parent="BottomLeftUI/GridContainer"]
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="BottomLeftUI/GridContainer/TrashUIBar" node_paths=PackedStringArray("UIBar", "uiWiggleAudio")]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 11.0
+offset_top = 11.0
+offset_right = 21.0
+offset_bottom = 69.75
+script = ExtResource("1_njdwo")
+UIBar = NodePath("..")
+uiWiggleAudio = NodePath("../../../../Audio/OutOfTrashAudio")
+
+[node name="ColorRect" type="ColorRect" parent="BottomLeftUI/GridContainer/TrashUIBar/Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.784314, 0.231373, 0.113725, 1)
+
+[node name="TextureRect" type="TextureRect" parent="BottomLeftUI/GridContainer/TrashUIBar"]
+layout_mode = 0
+offset_right = 32.0
+offset_bottom = 96.0
+texture = ExtResource("1_pwec2")
+
+[node name="FluidUIBar" type="Panel" parent="BottomLeftUI/GridContainer"]
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="BottomLeftUI/GridContainer/FluidUIBar" node_paths=PackedStringArray("UIBar", "uiWiggleAudio")]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 11.0
+offset_top = 11.0
+offset_right = 21.0
+offset_bottom = 69.75
+script = ExtResource("1_njdwo")
+resourceStartValue = 3000
+resource = 1
+UIBar = NodePath("..")
+uiWiggleAudio = NodePath("../../../../Audio/OutOfFluidAudio")
+
+[node name="ColorRect" type="ColorRect" parent="BottomLeftUI/GridContainer/FluidUIBar/Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.164706, 0.494118, 0.568627, 1)
+
+[node name="TextureRect" type="TextureRect" parent="BottomLeftUI/GridContainer/FluidUIBar"]
+layout_mode = 0
+offset_right = 32.0
+offset_bottom = 96.0
+texture = ExtResource("3_u0rg0")
+
+[node name="TopRightUI" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -162.0
+offset_bottom = 55.0
+grow_horizontal = 0
+
+[node name="CompletionUIBar" type="Panel" parent="TopRightUI"]
+layout_mode = 1
+anchors_preset = -1
+offset_left = -2.0
+offset_top = 4.0
+offset_right = -2.0
+offset_bottom = 4.0
+grow_horizontal = 0
+
+[node name="Panel" type="Panel" parent="TopRightUI/CompletionUIBar"]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.026
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 157.0
+offset_bottom = 13.0
+script = ExtResource("1_njdwo")
+IsResourceBar = false
+offsetTopMax = 3.0
+offsetTopMin = 157.0
+
+[node name="ColorRect" type="ColorRect" parent="TopRightUI/CompletionUIBar/Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.556863, 0.937255, 0.592157, 1)
+
+[node name="TextureRect" type="TextureRect" parent="TopRightUI/CompletionUIBar"]
+layout_mode = 0
+offset_right = 160.0
+offset_bottom = 16.0
+texture = ExtResource("4_7b8bc")
+
+[node name="TopLeftUI" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="GridContainer" type="GridContainer" parent="TopLeftUI" node_paths=PackedStringArray("hose")]
+layout_mode = 1
+anchors_preset = -1
+offset_top = 2.0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/h_separation = -2
+columns = 5
+script = ExtResource("5_3n0a0")
+hose = NodePath("Hose")
+
+[node name="Vacuum" type="TextureRect" parent="TopLeftUI/GridContainer"]
+layout_mode = 2
+texture = ExtResource("6_ybch3")
+
+[node name="Mop" type="TextureRect" parent="TopLeftUI/GridContainer"]
+layout_mode = 2
+texture = ExtResource("7_x8nsj")
+
+[node name="Hose" type="TextureRect" parent="TopLeftUI/GridContainer"]
+layout_mode = 2
+texture = ExtResource("8_5t10l")
+
+[node name="FadeInOutColorRect" type="ColorRect" parent="."]
+z_index = 11
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Audio" type="Node2D" parent="."]
+
+[node name="OutOfFluidAudio" type="AudioStreamPlayer2D" parent="Audio"]
+
+[node name="OutOfTrashAudio" type="AudioStreamPlayer2D" parent="Audio"]
+stream = ExtResource("11_5t10l")
+volume_db = -8.17

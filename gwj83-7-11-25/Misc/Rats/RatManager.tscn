@@ -1,0 +1,25 @@
+[gd_scene load_steps=3 format=3 uid="uid://f6woj1dh4ca0"]
+
+[ext_resource type="Script" uid="uid://daskivb86cn7v" path="res://Misc/NPC Scripts/Rats/RatManager.cs" id="1_tbd58"]
+[ext_resource type="AudioStream" uid="uid://cds6suaceqjw6" path="res://Audio/Rat/168567__psychentist__ratdeath.mp3" id="2_h4302"]
+
+[node name="_RatManager" type="Node2D" node_paths=PackedStringArray("Targets", "RatDeathAudio")]
+editor_description = "Targets - holds nodes that are placed at target positions for the rats around the map"
+script = ExtResource("1_tbd58")
+Targets = [NodePath("RatPositions/Position1"), NodePath("RatPositions/Position2"), NodePath("RatPositions/Position3"), NodePath("RatPositions/Position4")]
+RatDeathAudio = NodePath("RatDeathAudio")
+
+[node name="RatPositions" type="Node2D" parent="."]
+
+[node name="Position1" type="Node2D" parent="RatPositions"]
+
+[node name="Position2" type="Node2D" parent="RatPositions"]
+
+[node name="Position3" type="Node2D" parent="RatPositions"]
+
+[node name="Position4" type="Node2D" parent="RatPositions"]
+
+[node name="RatDeathAudio" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_h4302")
+volume_db = -12.764
+bus = &"SFX"

@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://dldd3dyij82qr"]
+
+[ext_resource type="Script" uid="uid://bu4xlmrgjopwn" path="res://TrashItems/TrashScripts/WallStain.cs" id="1_3k7pf"]
+[ext_resource type="Texture2D" uid="uid://b1xdxd87uiqar" path="res://TrashItems/TrashSprites/goop2.png" id="2_3k7pf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_amcsx"]
+size = Vector2(108, 100)
+
+[node name="Wallstain" type="Area2D"]
+collision_layer = 20
+collision_mask = 20
+collision_priority = 2.0
+input_pickable = false
+script = ExtResource("1_3k7pf")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+z_index = 1
+texture = ExtResource("2_3k7pf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_amcsx")
+debug_color = Color(0, 0.647696, 0.203708, 0.42)

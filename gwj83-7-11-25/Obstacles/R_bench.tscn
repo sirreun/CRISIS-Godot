@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://b3x88saev533t"]
+
+[ext_resource type="Texture2D" uid="uid://li3ny1etwaup" path="res://Obstacles/ObstacleSprites/Object Bench Right.png" id="1_8f8c3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c56md"]
+size = Vector2(15, 54.5)
+
+[node name="bench_L" type="StaticBody2D"]
+collision_layer = 5
+collision_mask = 2
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_8f8c3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-8.5, -1.25)
+shape = SubResource("RectangleShape2D_c56md")

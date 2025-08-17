@@ -1,0 +1,394 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Interactables\\EndOfLevelInteraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Interactables\\EndOfLevelInteraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Levels\\Level1FIx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Levels\\Level1FIx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Levels\\FirstTutorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Levels\\FirstTutorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\UI\\Scripts\\UserInterfaceManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:UI\\Scripts\\UserInterfaceManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Misc\\NPC Scripts\\Human.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Misc\\NPC Scripts\\Human.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\UI\\Scripts\\UICounter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:UI\\Scripts\\UICounter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Player\\PlayerScripts\\OtherPlayerControls.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Player\\PlayerScripts\\OtherPlayerControls.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\UI\\Scripts\\LevelLoader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:UI\\Scripts\\LevelLoader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\CutScenes\\Scripts\\CutSceneManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CutScenes\\Scripts\\CutSceneManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Levels\\LevelCompletion\\CompletionManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Levels\\LevelCompletion\\CompletionManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\TutorialStuff\\RatTutorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TutorialStuff\\RatTutorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Misc\\NPC Scripts\\Rats\\Rat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Misc\\NPC Scripts\\Rats\\Rat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Interactables\\TrashCompactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Interactables\\TrashCompactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Resources and Inventory\\Scripts\\ResourceManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Resources and Inventory\\Scripts\\ResourceManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\TrashItems\\TrashScripts\\TrashItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TrashItems\\TrashScripts\\TrashItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Player\\PlayerScripts\\HoseParticles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Player\\PlayerScripts\\HoseParticles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\DoorAnimation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DoorAnimation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Doors\\AnimatedScript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Doors\\AnimatedScript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Misc\\NPC Scripts\\Rats\\RatManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Misc\\NPC Scripts\\Rats\\RatManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Floor\\Scripts\\Cleaner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Floor\\Scripts\\Cleaner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\TutorialStuff\\LorbTutorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TutorialStuff\\LorbTutorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Floor\\BloodPuddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Floor\\BloodPuddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Floor\\Scripts\\DirtyFloorTileLayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Floor\\Scripts\\DirtyFloorTileLayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EndOfLevelInteraction.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Interactables\\EndOfLevelInteraction.cs",
+              "RelativeDocumentMoniker": "Interactables\\EndOfLevelInteraction.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Interactables\\EndOfLevelInteraction.cs",
+              "RelativeToolTip": "Interactables\\EndOfLevelInteraction.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAACIAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T19:51:15.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Level1FIx.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Levels\\Level1FIx.cs",
+              "RelativeDocumentMoniker": "Levels\\Level1FIx.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Levels\\Level1FIx.cs",
+              "RelativeToolTip": "Levels\\Level1FIx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T19:45:04.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FirstTutorial.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Levels\\FirstTutorial.cs",
+              "RelativeDocumentMoniker": "Levels\\FirstTutorial.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Levels\\FirstTutorial.cs",
+              "RelativeToolTip": "Levels\\FirstTutorial.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T19:37:06.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CutSceneManager.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\CutScenes\\Scripts\\CutSceneManager.cs",
+              "RelativeDocumentMoniker": "CutScenes\\Scripts\\CutSceneManager.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\CutScenes\\Scripts\\CutSceneManager.cs",
+              "RelativeToolTip": "CutScenes\\Scripts\\CutSceneManager.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T09:48:28.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TrashItem.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\TrashItems\\TrashScripts\\TrashItem.cs",
+              "RelativeDocumentMoniker": "TrashItems\\TrashScripts\\TrashItem.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\TrashItems\\TrashScripts\\TrashItem.cs",
+              "RelativeToolTip": "TrashItems\\TrashScripts\\TrashItem.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T09:07:37.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LevelLoader.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\UI\\Scripts\\LevelLoader.cs",
+              "RelativeDocumentMoniker": "UI\\Scripts\\LevelLoader.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\UI\\Scripts\\LevelLoader.cs",
+              "RelativeToolTip": "UI\\Scripts\\LevelLoader.cs",
+              "ViewState": "AQIAAGAAAAAAAAAAAAAAAJ4AAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T08:20:22.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Rat.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Misc\\NPC Scripts\\Rats\\Rat.cs",
+              "RelativeDocumentMoniker": "Misc\\NPC Scripts\\Rats\\Rat.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Misc\\NPC Scripts\\Rats\\Rat.cs",
+              "RelativeToolTip": "Misc\\NPC Scripts\\Rats\\Rat.cs",
+              "ViewState": "AQIAALgAAAAAAAAAAAAWwMoAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T08:09:01.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserInterfaceManager.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\UI\\Scripts\\UserInterfaceManager.cs",
+              "RelativeDocumentMoniker": "UI\\Scripts\\UserInterfaceManager.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\UI\\Scripts\\UserInterfaceManager.cs",
+              "RelativeToolTip": "UI\\Scripts\\UserInterfaceManager.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAAAAADwAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T07:24:31.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DoorAnimation.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\DoorAnimation.cs",
+              "RelativeDocumentMoniker": "DoorAnimation.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\DoorAnimation.cs",
+              "RelativeToolTip": "DoorAnimation.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T07:02:10.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HoseParticles.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Player\\PlayerScripts\\HoseParticles.cs",
+              "RelativeDocumentMoniker": "Player\\PlayerScripts\\HoseParticles.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Player\\PlayerScripts\\HoseParticles.cs",
+              "RelativeToolTip": "Player\\PlayerScripts\\HoseParticles.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAqwEUAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T06:04:06.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RatTutorial.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\TutorialStuff\\RatTutorial.cs",
+              "RelativeDocumentMoniker": "TutorialStuff\\RatTutorial.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\TutorialStuff\\RatTutorial.cs",
+              "RelativeToolTip": "TutorialStuff\\RatTutorial.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAADIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T05:58:00.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UICounter.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\UI\\Scripts\\UICounter.cs",
+              "RelativeDocumentMoniker": "UI\\Scripts\\UICounter.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\UI\\Scripts\\UICounter.cs",
+              "RelativeToolTip": "UI\\Scripts\\UICounter.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T05:46:18.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OtherPlayerControls.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Player\\PlayerScripts\\OtherPlayerControls.cs",
+              "RelativeDocumentMoniker": "Player\\PlayerScripts\\OtherPlayerControls.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Player\\PlayerScripts\\OtherPlayerControls.cs",
+              "RelativeToolTip": "Player\\PlayerScripts\\OtherPlayerControls.cs",
+              "ViewState": "AQIAADsAAAAAAAAAAAAWwEUAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T04:57:04.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Human.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Misc\\NPC Scripts\\Human.cs",
+              "RelativeDocumentMoniker": "Misc\\NPC Scripts\\Human.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Misc\\NPC Scripts\\Human.cs",
+              "RelativeToolTip": "Misc\\NPC Scripts\\Human.cs",
+              "ViewState": "AQIAAFkAAAAAAAAAAAAAAGIAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T17:35:38.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CompletionManager.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Levels\\LevelCompletion\\CompletionManager.cs",
+              "RelativeDocumentMoniker": "Levels\\LevelCompletion\\CompletionManager.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Levels\\LevelCompletion\\CompletionManager.cs",
+              "RelativeToolTip": "Levels\\LevelCompletion\\CompletionManager.cs",
+              "ViewState": "AQIAAEUAAAAAAAAAAAAAAE8AAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T20:58:55.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AnimatedScript.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Doors\\AnimatedScript.cs",
+              "RelativeDocumentMoniker": "Doors\\AnimatedScript.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Doors\\AnimatedScript.cs",
+              "RelativeToolTip": "Doors\\AnimatedScript.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T07:03:06.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ResourceManager.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Resources and Inventory\\Scripts\\ResourceManager.cs",
+              "RelativeDocumentMoniker": "Resources and Inventory\\Scripts\\ResourceManager.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Resources and Inventory\\Scripts\\ResourceManager.cs",
+              "RelativeToolTip": "Resources and Inventory\\Scripts\\ResourceManager.cs",
+              "ViewState": "AQIAADkAAAAAAAAAAAAAAEQAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T19:40:36.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TrashCompactor.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Interactables\\TrashCompactor.cs",
+              "RelativeDocumentMoniker": "Interactables\\TrashCompactor.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Interactables\\TrashCompactor.cs",
+              "RelativeToolTip": "Interactables\\TrashCompactor.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAADIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T18:01:44.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RatManager.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Misc\\NPC Scripts\\Rats\\RatManager.cs",
+              "RelativeDocumentMoniker": "Misc\\NPC Scripts\\Rats\\RatManager.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Misc\\NPC Scripts\\Rats\\RatManager.cs",
+              "RelativeToolTip": "Misc\\NPC Scripts\\Rats\\RatManager.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T06:16:43.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LorbTutorial.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\TutorialStuff\\LorbTutorial.cs",
+              "RelativeDocumentMoniker": "TutorialStuff\\LorbTutorial.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\TutorialStuff\\LorbTutorial.cs",
+              "RelativeToolTip": "TutorialStuff\\LorbTutorial.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T04:25:55.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BloodPuddle.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Floor\\BloodPuddle.cs",
+              "RelativeDocumentMoniker": "Floor\\BloodPuddle.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Floor\\BloodPuddle.cs",
+              "RelativeToolTip": "Floor\\BloodPuddle.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T17:50:03.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DirtyFloorTileLayer.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Floor\\Scripts\\DirtyFloorTileLayer.cs",
+              "RelativeDocumentMoniker": "Floor\\Scripts\\DirtyFloorTileLayer.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Floor\\Scripts\\DirtyFloorTileLayer.cs",
+              "RelativeToolTip": "Floor\\Scripts\\DirtyFloorTileLayer.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAAAC8AAABEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T17:25:27.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Cleaner.cs",
+              "DocumentMoniker": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Floor\\Scripts\\Cleaner.cs",
+              "RelativeDocumentMoniker": "Floor\\Scripts\\Cleaner.cs",
+              "ToolTip": "C:\\Users\\Me\\Documents\\GitHub\\Godot-83\\gwj83-7-11-25\\Floor\\Scripts\\Cleaner.cs",
+              "RelativeToolTip": "Floor\\Scripts\\Cleaner.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T20:13:19.265Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

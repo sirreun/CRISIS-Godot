@@ -1,0 +1,38 @@
+[gd_scene load_steps=3 format=3 uid="uid://dj4h72xc5x1g"]
+
+[ext_resource type="Script" uid="uid://crt7sphmwhuib" path="res://CutScenes/Scripts/CutScene.cs" id="1_lir3o"]
+[ext_resource type="Script" uid="uid://pv8jqrfvdwa0" path="res://CutScenes/Scripts/Section.cs" id="2_wsp5l"]
+
+[node name="_CompletionCutScene" type="Node2D" node_paths=PackedStringArray("sections")]
+script = ExtResource("1_lir3o")
+_Name = "LevelComplete"
+sections = [NodePath("Sections/CameraToDoor"), NodePath("Sections/CameraFromDoor"), NodePath("Sections/DoorOpens")]
+
+[node name="Sections" type="Node2D" parent="."]
+
+[node name="CameraToDoor" type="Node2D" parent="Sections" node_paths=PackedStringArray("sectionThatFollows", "cameraEndNode")]
+script = ExtResource("2_wsp5l")
+_Name = "Camera to Door"
+sectionThatFollows = NodePath("../CameraFromDoor")
+cameraEndNode = NodePath("../../>DoorPosition")
+cameraSpeed = 2.0
+
+[node name="CameraFromDoor" type="Node2D" parent="Sections" node_paths=PackedStringArray("startNode")]
+script = ExtResource("2_wsp5l")
+_Name = "Camera from Door"
+TimeStart = 1.0
+FollowsASection = true
+startNode = NodePath("../../>DoorPosition")
+cameraSpeed = 4.0
+
+[node name="DoorOpens" type="Node2D" parent="Sections"]
+script = ExtResource("2_wsp5l")
+_Name = "Door Opens"
+type = 1
+TimeStart = 1.0
+animationName = "open"
+animationLength = 2.0
+
+[node name=">DoorPosition" type="Node2D" parent="."]
+editor_description = "Should match the center of the exit door"
+position = Vector2(207, 4)

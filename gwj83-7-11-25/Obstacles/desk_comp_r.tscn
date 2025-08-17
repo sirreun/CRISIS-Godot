@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://cak2wlpj3b07t"]
+
+[ext_resource type="Texture2D" uid="uid://dee2kdykuudt0" path="res://Obstacles/ObstacleSprites/Desk Computers Facing Right.png" id="1_jyf3j"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uyvds"]
+size = Vector2(31, 66)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_y1txn"]
+polygon = PackedVector2Array(17, -37, -15, -37, -16, 47, 16, 47)
+
+[node name="DeskCompR" type="StaticBody2D"]
+
+[node name="DeskComputersFacingRight" type="Sprite2D" parent="."]
+texture = ExtResource("1_jyf3j")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.5, 14)
+shape = SubResource("RectangleShape2D_uyvds")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="."]
+occluder = SubResource("OccluderPolygon2D_y1txn")

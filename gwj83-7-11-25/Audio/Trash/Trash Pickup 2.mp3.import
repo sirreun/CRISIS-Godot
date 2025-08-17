@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dykvsebftsii"
+path="res://.godot/imported/Trash Pickup 2.mp3-f59b15473d3a001ef1f78e31d323776e.mp3str"
+
+[deps]
+
+source_file="res://Audio/Trash/Trash Pickup 2.mp3"
+dest_files=["res://.godot/imported/Trash Pickup 2.mp3-f59b15473d3a001ef1f78e31d323776e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

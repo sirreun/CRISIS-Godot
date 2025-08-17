@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://dd8kmfku78af0"]
+
+[ext_resource type="Script" uid="uid://crt7sphmwhuib" path="res://CutScenes/Scripts/CutScene.cs" id="1_5ql0o"]
+[ext_resource type="Script" uid="uid://pv8jqrfvdwa0" path="res://CutScenes/Scripts/Section.cs" id="2_3hfr6"]
+
+[node name="FadeIn" type="Node2D" node_paths=PackedStringArray("sections")]
+script = ExtResource("1_5ql0o")
+_Name = "Fade In"
+sections = [NodePath("Sections/Fade")]
+
+[node name="Sections" type="Node2D" parent="."]
+
+[node name="Fade" type="Node2D" parent="Sections"]
+script = ExtResource("2_3hfr6")
+type = 2

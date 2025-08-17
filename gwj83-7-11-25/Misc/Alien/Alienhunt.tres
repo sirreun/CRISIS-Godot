@@ -1,0 +1,63 @@
+[gd_resource type="SpriteFrames" load_steps=10 format=3 uid="uid://qwo2n6lqbt88"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hnaho"]
+region = Rect2(0, 0, 256, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vvpp8"]
+region = Rect2(256, 0, 256, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3khbh"]
+region = Rect2(512, 0, 256, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8bpsf"]
+region = Rect2(768, 0, 256, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b22bx"]
+region = Rect2(1024, 0, 256, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cmefh"]
+region = Rect2(1280, 0, 256, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r6yes"]
+region = Rect2(1536, 0, 256, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8kvkj"]
+region = Rect2(1792, 0, 256, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_38h8s"]
+region = Rect2(2048, 0, 256, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hnaho")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vvpp8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3khbh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8bpsf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b22bx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cmefh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r6yes")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8kvkj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_38h8s")
+}],
+"loop": true,
+"name": &"hunt",
+"speed": 15.0
+}]

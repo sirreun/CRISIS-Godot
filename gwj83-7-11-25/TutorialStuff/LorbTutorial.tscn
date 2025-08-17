@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://bttihr11pe5r6"]
+
+[ext_resource type="Script" uid="uid://hx8wm6xufva7" path="res://TutorialStuff/LorbTutorial.cs" id="1_xuucp"]
+[ext_resource type="PackedScene" uid="uid://jdqtnlfpj5gs" path="res://CutScenes/CutSceneIntroLorb.tscn" id="2_fa7i5"]
+
+[node name="LorbTutorial" type="Node2D" node_paths=PackedStringArray("cutscene")]
+script = ExtResource("1_xuucp")
+cutscene = NodePath("_LorbIntroCutscene")
+
+[node name="_LorbIntroCutscene" parent="." instance=ExtResource("2_fa7i5")]

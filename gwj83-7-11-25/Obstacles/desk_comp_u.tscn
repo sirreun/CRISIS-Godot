@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://cyoramtmstmtu"]
+
+[ext_resource type="Texture2D" uid="uid://bo5w2e4rkhkdo" path="res://Obstacles/ObstacleSprites/Desk with Computers.png" id="1_cpwtd"]
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_xsswd"]
+polygon = PackedVector2Array(-32, -19, 32, -19, 32, 14, -32, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lmoja"]
+size = Vector2(68, 40)
+
+[node name="DeskCompU" type="StaticBody2D"]
+
+[node name="DeskWithComputers" type="Sprite2D" parent="."]
+texture = ExtResource("1_cpwtd")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="."]
+position = Vector2(0, 7)
+occluder = SubResource("OccluderPolygon2D_xsswd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 12)
+shape = SubResource("RectangleShape2D_lmoja")

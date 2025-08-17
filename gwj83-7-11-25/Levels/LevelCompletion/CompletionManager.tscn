@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://blatwa6ebpvbn"]
+
+[ext_resource type="Script" uid="uid://qidqh4bxs2vd" path="res://Levels/LevelCompletion/CompletionManager.cs" id="1_an2j7"]
+[ext_resource type="AudioStream" uid="uid://8dots1bw3eiq" path="res://Audio/Level Finished/162473__kastenfrosch__successful.mp3" id="2_vcjm5"]
+
+[node name=">CompletionManager" type="Node2D" node_paths=PackedStringArray("levelCompleteAudio")]
+editor_description = "Dirty Floor - holds the Dirt tile layer from the Floor node"
+script = ExtResource("1_an2j7")
+levelCompleteAudio = NodePath("LevelCompleteStream")
+
+[node name="LevelCompleteStream" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_vcjm5")
+bus = &"SFX"

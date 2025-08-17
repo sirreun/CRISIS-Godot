@@ -1,0 +1,27 @@
+[gd_scene load_steps=5 format=3 uid="uid://b1cg2vaovh5fu"]
+
+[ext_resource type="Texture2D" uid="uid://cktn7m8xihb5t" path="res://Doors/Sprites/Door Animation.png" id="1_nm4dl"]
+[ext_resource type="Script" uid="uid://cecwyi2djbs6v" path="res://Doors/AnimatedScript.cs" id="2_o6pji"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o6pji"]
+atlas = ExtResource("1_nm4dl")
+region = Rect2(640, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xarlx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o6pji")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Doorbackground" type="Node2D"]
+z_index = -8
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_xarlx")
+script = ExtResource("2_o6pji")
+metadata/_custom_type_script = "uid://cecwyi2djbs6v"

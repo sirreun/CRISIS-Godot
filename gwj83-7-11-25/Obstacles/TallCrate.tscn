@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://dis3p0bddv1bb"]
+
+[ext_resource type="Texture2D" uid="uid://bu75bfr25bbrf" path="res://Obstacles/ObstacleSprites/Object Crate Tall.png" id="1_7tin2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c56md"]
+size = Vector2(42, 22)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_7tin2"]
+polygon = PackedVector2Array(-14, 7, -15, 32, 15, 32, 15, 7)
+
+[node name="TallCrate" type="StaticBody2D"]
+collision_layer = 5
+collision_mask = 2
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_7tin2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 23)
+shape = SubResource("RectangleShape2D_c56md")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="."]
+occluder = SubResource("OccluderPolygon2D_7tin2")

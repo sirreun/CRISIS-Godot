@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dgshh7e8gr6ui"]
+
+[ext_resource type="Script" uid="uid://qmqbobipl618" path="res://CutScenes/Scripts/CutSceneManager.cs" id="1_675ej"]
+
+[node name="CutSceneManager" type="Node2D"]
+script = ExtResource("1_675ej")

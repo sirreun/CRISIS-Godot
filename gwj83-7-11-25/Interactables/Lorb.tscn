@@ -1,0 +1,157 @@
+[gd_scene load_steps=22 format=3 uid="uid://bk3rc3oj1bv2k"]
+
+[ext_resource type="Texture2D" uid="uid://dpvrl50kxjcf2" path="res://Interactables/Lorb Animation.png" id="1_b14l3"]
+[ext_resource type="PackedScene" uid="uid://c0e1qa4un1gt2" path="res://Interactables/TrashCompactorInteraction.tscn" id="2_0qkfx"]
+[ext_resource type="Script" uid="uid://co8cgcq1o4low" path="res://Interactables/LorbAnimate.cs" id="2_p0xyv"]
+[ext_resource type="AudioStream" uid="uid://bl1f37bxcyuuw" path="res://Audio/LORB/LORB SOUND.mp3" id="4_1cvtp"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0qkfx"]
+atlas = ExtResource("1_b14l3")
+region = Rect2(0, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p0xyv"]
+atlas = ExtResource("1_b14l3")
+region = Rect2(0, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1cvtp"]
+atlas = ExtResource("1_b14l3")
+region = Rect2(32, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gdv06"]
+atlas = ExtResource("1_b14l3")
+region = Rect2(64, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vt2vp"]
+atlas = ExtResource("1_b14l3")
+region = Rect2(96, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jk5wy"]
+atlas = ExtResource("1_b14l3")
+region = Rect2(128, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6gx77"]
+atlas = ExtResource("1_b14l3")
+region = Rect2(160, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gejei"]
+atlas = ExtResource("1_b14l3")
+region = Rect2(192, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1plys"]
+atlas = ExtResource("1_b14l3")
+region = Rect2(192, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qloxs"]
+atlas = ExtResource("1_b14l3")
+region = Rect2(160, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cn3el"]
+atlas = ExtResource("1_b14l3")
+region = Rect2(128, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7gwfs"]
+atlas = ExtResource("1_b14l3")
+region = Rect2(96, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k7pwu"]
+atlas = ExtResource("1_b14l3")
+region = Rect2(64, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uxrmo"]
+atlas = ExtResource("1_b14l3")
+region = Rect2(32, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rj70l"]
+atlas = ExtResource("1_b14l3")
+region = Rect2(0, 0, 32, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_b14l3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0qkfx")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p0xyv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1cvtp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gdv06")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vt2vp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jk5wy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6gx77")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gejei")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gejei")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1plys")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gejei")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qloxs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cn3el")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7gwfs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k7pwu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uxrmo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rj70l")
+}],
+"loop": false,
+"name": &"interact",
+"speed": 15.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xdn60"]
+size = Vector2(31, 54)
+
+[node name="Lorb" type="StaticBody2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_b14l3")
+animation = &"interact"
+frame = 15
+frame_progress = 1.0
+script = ExtResource("2_p0xyv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-0.5, 5)
+shape = SubResource("RectangleShape2D_xdn60")
+
+[node name="TrashCompactorInteraction" parent="." node_paths=PackedStringArray("sprite", "lorbAudio") instance=ExtResource("2_0qkfx")]
+position = Vector2(0, 48)
+sprite = NodePath("../AnimatedSprite2D")
+lorbAudio = NodePath("../LORBStream")
+
+[node name="LORBStream" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("4_1cvtp")
+volume_db = -0.945
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="AnimatedSprite2D" method="AnimationFinished"]

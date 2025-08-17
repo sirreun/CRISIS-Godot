@@ -1,0 +1,53 @@
+[gd_scene load_steps=8 format=3 uid="uid://cy78ktsfqkwi7"]
+
+[ext_resource type="Script" uid="uid://br8vwskgx77np" path="res://Floor/BloodPuddle.cs" id="1_3jajs"]
+[ext_resource type="Texture2D" uid="uid://kpkfgwyxg7mh" path="res://Misc/NPC Sprites/Human/BloodSplat.png" id="1_8vmhr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3jajs"]
+atlas = ExtResource("1_8vmhr")
+region = Rect2(0, 0, 96, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bp0ge"]
+atlas = ExtResource("1_8vmhr")
+region = Rect2(96, 0, 96, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_snch2"]
+atlas = ExtResource("1_8vmhr")
+region = Rect2(192, 0, 96, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uifn4"]
+atlas = ExtResource("1_8vmhr")
+region = Rect2(192, 0, 96, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lcf3h"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3jajs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bp0ge")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_snch2")
+}],
+"loop": true,
+"name": &"bloodSplash",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uifn4")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="BloodPuddle" type="Node2D"]
+script = ExtResource("1_3jajs")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(48, 16)
+sprite_frames = SubResource("SpriteFrames_lcf3h")
+animation = &"idle"

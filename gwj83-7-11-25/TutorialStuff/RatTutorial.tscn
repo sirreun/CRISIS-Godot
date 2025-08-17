@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://ciwlu8c23ij0m"]
+
+[ext_resource type="Script" uid="uid://dlwdfoy04n5fw" path="res://TutorialStuff/RatTutorial.cs" id="1_proiv"]
+[ext_resource type="AudioStream" uid="uid://d0u3jr3ymmqtk" path="res://Audio/Rat/648450__audiopapkin__impact-sfx-030.wav" id="2_oxib1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_proiv"]
+size = Vector2(139.25, 56.25)
+
+[node name="RatTutorial" type="Area2D" node_paths=PackedStringArray("ratIntroAudio")]
+collision_layer = 7
+collision_mask = 2
+script = ExtResource("1_proiv")
+ratIntroAudio = NodePath("RatIntroStream")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1.5, -0.5)
+shape = SubResource("RectangleShape2D_proiv")
+
+[node name="RatIntroStream" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_oxib1")
+bus = &"Background"
+
+[connection signal="body_entered" from="." to="." method="OnBodyEntered"]

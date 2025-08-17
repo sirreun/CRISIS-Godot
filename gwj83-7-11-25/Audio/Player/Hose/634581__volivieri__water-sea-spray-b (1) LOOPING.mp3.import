@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b2ih88akpnaae"
+path="res://.godot/imported/634581__volivieri__water-sea-spray-b (1) LOOPING.mp3-3ad60f9c6e061a74872e75b5da08510e.mp3str"
+
+[deps]
+
+source_file="res://Audio/Player/Hose/634581__volivieri__water-sea-spray-b (1) LOOPING.mp3"
+dest_files=["res://.godot/imported/634581__volivieri__water-sea-spray-b (1) LOOPING.mp3-3ad60f9c6e061a74872e75b5da08510e.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bl1f37bxcyuuw"
+path="res://.godot/imported/LORB SOUND.mp3-0d2b18a5be2f152d64bb972ebbd87f6c.mp3str"
+
+[deps]
+
+source_file="res://Audio/LORB/LORB SOUND.mp3"
+dest_files=["res://.godot/imported/LORB SOUND.mp3-0d2b18a5be2f152d64bb972ebbd87f6c.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

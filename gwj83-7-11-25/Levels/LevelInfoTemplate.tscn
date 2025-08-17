@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://bvv1vac0elcgc"]
+
+[ext_resource type="Script" uid="uid://cf8gcvnhuevgm" path="res://Levels/Scripts/Level.cs" id="1_dej5d"]
+
+[node name="_LevelInfoTemplate" type="Node2D" node_paths=PackedStringArray("cutscenes")]
+editor_description = "Stores the level information. 
+
+Number - the level number
+Cutscenes - a list of cutscenes this level will use. The first one should always be the end of level cutscene.
+Trash Items Parent - parent node for trash items in the scene. Used by the completion manager"
+script = ExtResource("1_dej5d")
+Number = 1
+cutscenes = []
+
+[node name=">CutScenes" type="Node2D" parent="."]
+editor_description = "Cutscenes are comprised of a CutSceneTemplate.tscn, which has section nodes as children. See LevelCompleteCutScene as an example."

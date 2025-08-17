@@ -1,0 +1,73 @@
+[gd_scene load_steps=3 format=3 uid="uid://jdqtnlfpj5gs"]
+
+[ext_resource type="Script" uid="uid://crt7sphmwhuib" path="res://CutScenes/Scripts/CutScene.cs" id="1_ucqnt"]
+[ext_resource type="Script" uid="uid://pv8jqrfvdwa0" path="res://CutScenes/Scripts/Section.cs" id="2_vavla"]
+
+[node name="_LorbIntroCutscene" type="Node2D" node_paths=PackedStringArray("sections")]
+editor_description = "Only plays once"
+script = ExtResource("1_ucqnt")
+_Name = "Lorb Intro"
+sections = [NodePath("Sections/CameraToLorb"), NodePath("Sections/CameraFromLorb")]
+
+[node name="Sections" type="Node2D" parent="."]
+
+[node name="CameraToLorb" type="Node2D" parent="Sections" node_paths=PackedStringArray("sectionThatFollows", "cameraEndNode")]
+editor_description = "Section of a cutscene.
+Name - descriptive name for the section
+Type - the type of section and consquetially, which properties need to be changed
+TimeStart - how much time should pass before the section starts playing. Leaving it at zero means the section will play as soon as the cutscene is called.
+Follows A Section - check if the section should only play once another section is done.
+Section That Follows - if not null, this section will call another section play after it finishes.
+
+> Move Camera Properties:
+Main Camera - the camera that is a child of the Player named 2DCamera
+Cutscene Camera - the CutSceneCamera in the level
+Start Node - the node where the camera should start ex. Player
+Camera End Node - the node where the camera should end ex. a node child that is positioned in the scene
+Camera Speed - best to start at 2.0
+
+> Play Animation Properties:
+Animated Sprite 2d - the sprite to be animated
+Animation Name - the name of the animation to be called
+Animation Length - the approx length of the animation (just need to play around with it)
+
+> Fade In and Out Properties:
+Fade Speed - how fast the fade is. Only needs to be changed for debugging
+"
+script = ExtResource("2_vavla")
+_Name = "ExampleSection"
+sectionThatFollows = NodePath("../CameraFromLorb")
+cameraEndNode = NodePath("../../>LorbPosition")
+cameraSpeed = 2.0
+
+[node name="CameraFromLorb" type="Node2D" parent="Sections" node_paths=PackedStringArray("startNode")]
+editor_description = "Section of a cutscene.
+Name - descriptive name for the section
+Type - the type of section and consquetially, which properties need to be changed
+TimeStart - how much time should pass before the section starts playing. Leaving it at zero means the section will play as soon as the cutscene is called.
+Follows A Section - check if the section should only play once another section is done.
+Section That Follows - if not null, this section will call another section play after it finishes.
+
+> Move Camera Properties:
+Main Camera - the camera that is a child of the Player named 2DCamera
+Cutscene Camera - the CutSceneCamera in the level
+Start Node - the node where the camera should start ex. Player
+Camera End Node - the node where the camera should end ex. a node child that is positioned in the scene
+Camera Speed - best to start at 2.0
+
+> Play Animation Properties:
+Animated Sprite 2d - the sprite to be animated
+Animation Name - the name of the animation to be called
+Animation Length - the approx length of the animation (just need to play around with it)
+
+> Fade In and Out Properties:
+Fade Speed - how fast the fade is. Only needs to be changed for debugging
+"
+script = ExtResource("2_vavla")
+_Name = "ExampleSection"
+FollowsASection = true
+startNode = NodePath("../../>LorbPosition")
+cameraSpeed = 4.0
+
+[node name=">LorbPosition" type="Node2D" parent="."]
+editor_description = "place on lorb!"

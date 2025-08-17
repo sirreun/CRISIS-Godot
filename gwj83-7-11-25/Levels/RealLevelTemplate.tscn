@@ -1,0 +1,67 @@
+[gd_scene load_steps=11 format=3 uid="uid://chs86y7yfgw88"]
+
+[ext_resource type="PackedScene" uid="uid://8nxd0x8rqcqm" path="res://Resources and Inventory/ResourceManager.tscn" id="1_k5a0g"]
+[ext_resource type="PackedScene" uid="uid://blatwa6ebpvbn" path="res://Levels/LevelCompletion/CompletionManager.tscn" id="2_3o6rk"]
+[ext_resource type="PackedScene" uid="uid://dgshh7e8gr6ui" path="res://CutScenes/CutSceneManager.tscn" id="3_3aaje"]
+[ext_resource type="PackedScene" uid="uid://3icroai8kwvq" path="res://Floor/Floor.tscn" id="3_60lpj"]
+[ext_resource type="PackedScene" uid="uid://cmqo2sy6x0ew3" path="res://Resources and Inventory/InventoryManager.tscn" id="4_4q6cj"]
+[ext_resource type="PackedScene" uid="uid://bvv1vac0elcgc" path="res://Levels/LevelInfoTemplate.tscn" id="5_1b2jv"]
+[ext_resource type="PackedScene" uid="uid://f6woj1dh4ca0" path="res://Misc/Rats/RatManager.tscn" id="5_vtrth"]
+[ext_resource type="PackedScene" uid="uid://dj4h72xc5x1g" path="res://CutScenes/CompletionCutScene.tscn" id="6_hbv15"]
+[ext_resource type="TileSet" uid="uid://2fl2vlk5lq3" path="res://Floor/TileSets/DirtTileSet.tres" id="8_51m8q"]
+[ext_resource type="PackedScene" uid="uid://7uypbawb0m5n" path="res://Player/Roomba (Player).tscn" id="8_hbv15"]
+
+[node name="_Level" type="Node2D"]
+editor_description = "Place this file inside a new scene when making a new level. Do NOT copy this file, this will cause errors with the scene loader. Once added the new scene, make children editable for this scene to make changes."
+
+[node name="Managers" type="Node2D" parent="."]
+
+[node name="ResourceManager" parent="Managers" instance=ExtResource("1_k5a0g")]
+
+[node name=">CompletionManager" parent="Managers" instance=ExtResource("2_3o6rk")]
+
+[node name="CutSceneManager" parent="Managers" instance=ExtResource("3_3aaje")]
+
+[node name=">InventoryManager" parent="Managers" instance=ExtResource("4_4q6cj")]
+
+[node name="_RatManager" parent="Managers" instance=ExtResource("5_vtrth")]
+
+[node name="Data" type="Node2D" parent="."]
+
+[node name="_LevelInfoTemplate" parent="Data" node_paths=PackedStringArray("cutscenes", "trashItemsParent") instance=ExtResource("5_1b2jv")]
+cutscenes = [NodePath(">CutScenes/_CompletionCutScene")]
+trashItemsParent = NodePath("../../>TrashItems")
+
+[node name="_CompletionCutScene" parent="Data/_LevelInfoTemplate/>CutScenes" index="0" instance=ExtResource("6_hbv15")]
+
+[node name="_Floor" parent="." instance=ExtResource("3_60lpj")]
+
+[node name=">Dirt" parent="_Floor/>DirtyFloor" index="1"]
+tile_set = ExtResource("8_51m8q")
+
+[node name=">TrashItems" type="Node2D" parent="."]
+editor_description = "needs at least one child or completion manager won't work
+Rats go here and wall stains too"
+
+[node name="Obstacles" type="Node2D" parent="."]
+z_index = 5
+
+[node name="Walls" type="Node2D" parent="."]
+
+[node name="WallsTileMapLayer" type="TileMapLayer" parent="Walls"]
+
+[node name="Interactables" type="Node2D" parent="."]
+
+[node name="_Roomba (Player)" parent="." instance=ExtResource("8_hbv15")]
+
+[node name="CutSceneCamera" type="Camera2D" parent="."]
+
+[node name=">LevelExit" type="Node2D" parent="."]
+editor_description = "Typically parent to ExitDoor.tscn.
+Holds the exit condition for the level loader ex. leaving through the door loads the next level."
+
+[node name="NPCs" type="Node2D" parent="."]
+
+[editable path="Data/_LevelInfoTemplate"]
+[editable path="Data/_LevelInfoTemplate/>CutScenes/>CutSceneTemplate"]
+[editable path="_Floor"]

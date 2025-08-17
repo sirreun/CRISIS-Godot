@@ -1,0 +1,95 @@
+[gd_scene load_steps=12 format=3 uid="uid://vg0g4fvcq13h"]
+
+[ext_resource type="Script" uid="uid://u3f4fx0qriov" path="res://Player/Depreciated/PlayerControls.cs" id="1_plyyf"]
+[ext_resource type="Texture2D" uid="uid://cylj7564n51w8" path="res://Player/PlayerSprites/PC R.png" id="2_ccwh7"]
+[ext_resource type="Texture2D" uid="uid://bqevgyiinq1rm" path="res://Player/PlayerSprites/PC D.png" id="2_plyyf"]
+[ext_resource type="Texture2D" uid="uid://dfvvn24gsstf" path="res://Player/PlayerSprites/PC U.png" id="3_cdvr3"]
+[ext_resource type="Texture2D" uid="uid://cwrdapamab2w0" path="res://Player/PlayerSprites/PC UR.png" id="4_mk4wj"]
+[ext_resource type="Texture2D" uid="uid://kfrjvciyl3aw" path="res://Player/PlayerSprites/PC UL.png" id="5_oepou"]
+[ext_resource type="Texture2D" uid="uid://d2fvxph45getg" path="res://Player/PlayerSprites/PC DR.png" id="7_ytsks"]
+[ext_resource type="Texture2D" uid="uid://k4ymwel0motx" path="res://Player/PlayerSprites/PC DL.png" id="8_ukha6"]
+[ext_resource type="Texture2D" uid="uid://dfft2xemlteav" path="res://Player/PlayerSprites/PC L.png" id="9_bcwto"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_f5kl7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ccwh7")
+}],
+"loop": true,
+"name": &"east",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_cdvr3")
+}],
+"loop": true,
+"name": &"north",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_mk4wj")
+}],
+"loop": true,
+"name": &"northeast",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_oepou")
+}],
+"loop": true,
+"name": &"northwest",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_plyyf")
+}],
+"loop": true,
+"name": &"south",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_ytsks")
+}],
+"loop": true,
+"name": &"southeast",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_ukha6")
+}],
+"loop": true,
+"name": &"southwest",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_bcwto")
+}],
+"loop": true,
+"name": &"west",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xll00"]
+radius = 14.0
+
+[node name="Roomba(player)" type="Area2D" node_paths=PackedStringArray("_animatedSprite2D")]
+collision_layer = 2
+collision_mask = 13
+script = ExtResource("1_plyyf")
+_animatedSprite2D = NodePath("AnimatedSprite2D")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_f5kl7")
+animation = &"south"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_xll00")
